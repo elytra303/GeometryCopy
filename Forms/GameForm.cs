@@ -5,6 +5,7 @@ using System.Drawing.Drawing2D;
 using System.Windows.Forms;
 using GeometryCopy.Models;
 using GeometryCopy.Utils;
+using Timer = System.Windows.Forms.Timer;
 
 namespace GeometryCopy.Forms
 {
