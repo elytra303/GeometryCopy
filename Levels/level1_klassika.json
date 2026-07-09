@@ -1,0 +1,21 @@
+{
+  "Name": "Классика",
+  "Tiles": [
+    { "X": 5, "Y": 0, "Type": "spike" },
+    { "X": 6, "Y": 0, "Type": "spike" },
+    { "X": 10, "Y": 0, "Type": "block" },
+    { "X": 10, "Y": 1, "Type": "block" },
+    { "X": 11, "Y": 0, "Type": "block" },
+    { "X": 14, "Y": 0, "Type": "spike" },
+    { "X": 18, "Y": 0, "Type": "orb" },
+    { "X": 22, "Y": 0, "Type": "block" },
+    { "X": 23, "Y": 0, "Type": "block" },
+    { "X": 24, "Y": 0, "Type": "block" },
+    { "X": 27, "Y": 0, "Type": "spike" },
+    { "X": 30, "Y": 0, "Type": "spike" },
+    { "X": 31, "Y": 0, "Type": "spike" },
+    { "X": 36, "Y": 0, "Type": "block" },
+    { "X": 40, "Y": 0, "Type": "orb" },
+    { "X": 44, "Y": 0, "Type": "spike" }
+  ]
+}

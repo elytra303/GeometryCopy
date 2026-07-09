@@ -1,0 +1,24 @@
+{
+  "Name": "Полёт",
+  "Tiles": [
+    { "X": 4, "Y": 0, "Type": "spike" },
+    { "X": 8, "Y": 0, "Type": "block" },
+    { "X": 8, "Y": 1, "Type": "spike" },
+    { "X": 12, "Y": 0, "Type": "orb" },
+    { "X": 16, "Y": 0, "Type": "spike" },
+    { "X": 17, "Y": 0, "Type": "spike" },
+    { "X": 20, "Y": 0, "Type": "block" },
+    { "X": 21, "Y": 0, "Type": "block" },
+    { "X": 22, "Y": 0, "Type": "block" },
+    { "X": 25, "Y": 0, "Type": "orb" },
+    { "X": 29, "Y": 0, "Type": "spike" },
+    { "X": 33, "Y": 0, "Type": "block" },
+    { "X": 33, "Y": 1, "Type": "block" },
+    { "X": 33, "Y": 2, "Type": "block" },
+    { "X": 37, "Y": 0, "Type": "spike" },
+    { "X": 38, "Y": 0, "Type": "spike" },
+    { "X": 39, "Y": 0, "Type": "spike" },
+    { "X": 43, "Y": 0, "Type": "orb" },
+    { "X": 47, "Y": 0, "Type": "spike" }
+  ]
+}
